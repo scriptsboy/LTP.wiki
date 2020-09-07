@@ -1,0 +1,15 @@
+Petr Vorel edited this page on 20 Jul · 5 revisions
+LTP – Linux Test Project
+The Linux Test Project is a joint project started by SGI, developed and maintained by IBM, Cisco, Fujitsu, SUSE, Red Hat and others, that has a goal to deliver test suites to the open source community that validate the reliability, robustness, and stability of Linux. The LTP testsuite contains a collection of tools for testing the Linux kernel and related features.
+
+Contact information
+Developers corner
+Test Writing Guidelines
+LTP Library API Writing Guidelines
+C Test Case Tutorial
+Build System
+If something is not covered there don't hesitate to ask on the LTP mailing list.
+
+Although we accept GitHub pull requests, the preferred way is sending patches to our mailing list.
+
+It's a good idea to test patches on Travis CI before posting to mailing list. Our travis setup covers various architectures and distributions in order to make sure LTP compiles cleanly on most common configurations. For testing you need to sign up to Travis CI, enable running builds on your LTP fork on https://travis-ci.org/account/repositories and push your branch.
